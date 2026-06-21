@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css?family=Inter:regular,500,600,700,800" rel="stylesheet" />
+  <link rel="shortcut icon" href="img/short/LogoShort.svg" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css" />
+  <title>SimpleSwap</title>
+</head>
+
+<body>
+
+  <div class="background background-header">
+    <header class="header">
+      <div class="container">
+        <div class="header__content">
+          <div class="header__buttons">
+            <img class="header__logo" src="img/logo.svg">
+            <div class="header__links">
+              <a class="header__anchor link" href="#main">Crypto exchange</a>
+              <a class="header__anchor link" href="#about">About</a>
+            </div>
+          </div>
+          <a class="header__wallet-button button" href="https://www.bestchange.ru/">Log In</a>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <div class="background background-body">
+    <section class="main" id="main">
+      <div class="container">
+        <div class="main__content">
+          <h1 class="main__title">Crypto Exchange</h1>
+          <p class="main__subtext">Trade crypto in an instant</p>
+          <hr class="main__line line">
+          <div class="main__changer">
+            <div class="main__changer-titles">
+              <h3 class="main__changer-title">Send from</h3>
+              <h3 class="main__changer-title">To gain</h3>
+            </div>
+            <div class="main__changer-form">
+              <div class="main__changer-from-to">
+                <h3 class="main__changer-title main__changer-title-mini">Send from</h3>
+                <div class="main__changer-wallet-input-block">
+                  <input type="number" class="main__changer-wallet-input" onkeyup="exchange()" id="input-from"
+                    placeholder="0.0 ">
+                  <input class="main__changer-wallet-input main__changer-wallet-cripta" id="from-coin-type" value=""
+                    readonly>
+                </div>
+                <ul class="main__changer-items">
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick="send_from1()" id="coin-1">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__BTC.svg">
+                      <p class="main__changer-value">Bitcoin<br><span>BTC</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick="send_from2()" id="coin-2">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__ETH.svg">
+                      <p class="main__changer-value">Ethereum<br><span>ETH</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick="send_from3()" id="coin-3">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__LTC.svg">
+                      <p class="main__changer-value">Litecoin<br><span>LTC</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick="send_from4()" id="coin-4">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__SOL.svg">
+                      <p class="main__changer-value">Solana<br><span>SOL</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick="send_from5()" id="coin-5">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__BNB.svg">
+                      <p class="main__changer-value">BNB<br><span>BNB</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick="send_from6()" id="coin-6">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__APT.svg">
+                      <p class="main__changer-value">APTOS<br><span>APT</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick=" send_from7()" id="coin-7">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__TETH.svg">
+                      <p class="main__changer-value">Tether ERC20<br><span>USDT</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick="send_from8()" id="coin-8">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__TETH.svg">
+                      <p class="main__changer-value">Tether TRC20<br><span>USDT</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button first" onclick="send_from9()" id="coin-9">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__XRP.svg">
+                      <p class="main__changer-value">Ripple<br><span>XRP</span></p>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+              <img class="main__changer-arrow" src="img/arrows.svg">
+              <div class="main__changer-from-to">
+                <h3 class="main__changer-title main__changer-title-mini">To gain</h3>
+                <div class="main__changer-wallet-input-block">
+                  <input type="number" class="main__changer-wallet-input" id="input-to" placeholder="0.0" readonly>
+                  <input class="main__changer-wallet-input main__changer-wallet-cripta" id="to-coin-type" value=""
+                    readonly>
+                </div>
+                <ul class="main__changer-items">
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-1 second" onclick="send_to1()" id="coin2-1">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__BTC.svg">
+                      <p class="main__changer-value">Bitcoin<br><span>BTC</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-2 second" onclick="send_to2()" id="coin2-2">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__ETH.svg">
+                      <p class="main__changer-value">Ethereum<br><span>ETH</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-3 second" onclick="send_to3()" id="coin2-3">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__LTC.svg">
+                      <p class="main__changer-value">Litecoin<br><span>LTC</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-4 second" onclick="send_to4()" id="coin2-4">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__SOL.svg">
+                      <p class="main__changer-value">Solana<br><span>SOL</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-5 second" onclick="send_to5()" id="coin2-5">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__BNB.svg">
+                      <p class="main__changer-value">BNB <br><span>BNB</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-6 second" onclick="send_to6()" id="coin2-6">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__APT.svg">
+                      <p class="main__changer-value">APTOS<br><span>APT</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-7 second" onclick="send_to7()" id="coin2-7">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__TETH.svg">
+                      <p class="main__changer-value">Tether ERC20<br><span>USDT</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-8 second" onclick="send_to8()" id="coin2-8">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__TETH.svg">
+                      <p class="main__changer-value">Tether TRC20<br><span>USDT</span></p>
+                    </button>
+                  </li>
+                  <li class="main__changer-item">
+                    <button class="main__changer-button coin-9 second" onclick="send_to9()" id="coin2-9">
+                      <img class="main__changer-cripto-icon" src="img/cripto-val-icon/cripto-val-icon__XRP.svg">
+                      <p class="main__changer-value">Ripple<br><span>XRP</span></p>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="main__mail-block">
+            <div class="main__mail">
+              <p class="main__mail-inscription">Your Email</p>
+              <input type="text" class="main__mail-input" id="mail-input" placeholder="Example@gmail.com" id="">
+            </div>
+            <div class="main__mail">
+              <p class="main__mail-inscription">Your Address</p>
+              <input type="text" class="main__mail-input" id="adress-input"
+                placeholder="LXzLIo9rAm28ZfDy2bjd7ShGqB84lc">
+            </div>
+            <button class="main__mail-button button">Exchange<img src="img/exchange-arrow.svg"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__content">
+          <div class="about__information-block">
+            <h3 class="about__title">How it works?</h3>
+            <p class="about__text">Our service is designed for those who appreciate the speed 
+              and efficiency of currency exchange. We care about our reputation, therefore, we ensure reliability and security. We give guarantees to our clients and bring everything to the result. Quality service — our priority.</p>
+          </div>
+          <ul class="about__items">
+            <li class="about__item">
+              <img class="about__item-img" src="img/about-icon-1.svg">
+              <p class="about__item-title">Choose a pair</p>
+              <p class="about__item-text">Choose a cryptocurrency pair. Enter the number of coins you want to exchange</p>
+            </li>
+            <img class="about__arrow" src="img/about-arrow.svg" alt="->">
+            <li class="about__item">
+              <img class="about__item-img" src="img/about-icon-2.svg">
+              <p class="about__item-title">Enter your email and address</p>
+              <p class="about__item-text">Enter your email and cryptocurrency address. Then click on the button and send the funds to our address</p>
+            </li>
+            <img class="about__arrow" src="img/about-arrow.svg" alt="->">
+            <li class="about__item">
+              <img class="about__item-img" src="img/about-icon-3.svg">
+              <p class="about__item-title">Get your exchange</p>
+              <p class="about__item-text">The platform will automatically exchange and send your funds</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <hr class="footer__line">
+        <div class="footer__content">
+          <p class="footer__text">Powered by <span>Simpleswap</span></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+
+
+  <dialog class="modal" id="modal">
+    <div class="modal__title-block modal__block">
+      <h3 class="modal__title">Application #211419</h3>
+    </div>
+    <div class="modal__proposition modal__gray-block modal__block">
+      <div class="modal__condition">
+        <p class="modal__condition-title">You’ll send</p>
+        <div class="modal__condition-text-block">
+          <div class="modal__condition-price" id="cond-price-sent">1</div>
+          <div class="modal__condition-value" id="from-coin-type1">а</div>
+        </div>
+      </div>
+      <img class="modal__img-arrow" src="img/modal-arrow.svg" alt="->">
+      <div class="modal__condition">
+        <p class="modal__condition-title">You’ll receive</p>
+        <div class="modal__condition-text-block">
+          <div class="modal__condition-price" id="cond-price-recieved">2</div>
+          <div class="modal__condition-value" id="to-coin-type1">б</div>
+        </div>
+      </div>
+    </div>
+    <hr class="modal__line modal__block">
+    <p class="modal__pay-text">To pay for the application, transfer <br> the cryptocurrency to the address</p>
+    <div class="modal__pay-block modal__gray-block modal__block">
+      <div class="modal__addres">
+        <p class="modal__text-copy">Send your funds to the adress</p>
+        <div class="modal__link-to-copy js-copy-text js-copy-btn"></div>
+      </div>
+      <div class="modal__qr-code"></div>
+    </div>
+    <hr class="modal__line modal__block">
+    <div class="modal__buttons-block modal__block">
+      <p class="modal__button-text">After payment, click the «I paid» button to create an application</p>
+      <div class="modal__buttons">
+        <button class="modal__btn modal__btn-cancel button">Cancel</button>
+        <button class="modal__btn modal__btn-paid button">I paid</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="modal__bg"></dialog>
+
+  <dialog class="waiting" id="waiting">
+    <div class="modal__title-block modal__block">
+      <h3 class="modal__title">Application #211419</h3>
+    </div>
+    <div class="modal__proposition modal__gray-block modal__block">
+      <div class="modal__condition">
+        <p class="modal__condition-title">You’ll send</p>
+        <div class="modal__condition-text-block">
+          <div class="modal__condition-price" id="cond-price-sent1">1</div>
+          <div class="modal__condition-value" id="from-coin-type11">а</div>
+        </div>
+      </div>
+      <img class="modal__img-arrow" src="img/modal-arrow.svg" alt="->">
+      <div class="modal__condition">
+        <p class="modal__condition-title">You’ll receive</p>
+        <div class="modal__condition-text-block">
+          <div class="modal__condition-price" id="cond-price-recieved1">2</div>
+          <div class="modal__condition-value" id="to-coin-type11">б</div>
+        </div>
+      </div>
+    </div>
+    <div class="modal__buttons-block modal__block">
+      <p class="waiting__button-text">We are waiting for confirmation from the network. After that, we’ll fix
+        the current rate and send you the cryptocurrency to your address.</p>
+      <div class="modal__buttons">
+        <button class="modal__btn waiting__btn-close button">Cancel</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="waititng__bg"></dialog>
+
+  <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.4/clipboard.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/popup.js"></script>
+
+</body>
+
+</html>
