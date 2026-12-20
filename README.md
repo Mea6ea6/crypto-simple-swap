@@ -24,13 +24,15 @@ Educational layout mockup; not affiliated with the brand; names/logos belong to 
   <img src="docs/screenshots/home-mobile.png" width="170" alt="home-mobile">
 </p>
 
+<p><img src="docs/screenshots/popup.png" width="560" alt="popup"></p>
+
 ## Features
 
 - "Send from" / "To gain" panels with nine selectable coins (BTC, ETH, LTC, SOL, BNB, APT, USDT ERC20/TRC20, XRP) and amount inputs
 - Converter logic in `js/main.js`; email and address fields for the exchange form
-- Order popups built with the native `<dialog>` element ("Application #211419": amounts, address with copy button, QR code, Cancel / I paid) followed by a "waiting" popup (`js/popup.js`)
+- Demo order dialogs built with the native `<dialog>` element (amounts, a placeholder address with copy button, a placeholder QR code, Cancel / Continue) followed by a second demo screen (`js/popup.js`)
 - "How it works" section with three steps
-- Responsive layout: media queries at 1440, 1199, 991, 768, 580, 465 and 422 px
+- Responsive layout: media queries at 1440, 1199, 991, 768, 580, 465 and 422 px; no horizontal scroll at 390 and 320 px
 - Uses jQuery and clipboard.js from CDNs, and Inter from Google Fonts
 
 ## Tech stack
@@ -80,4 +82,4 @@ Other pages from the same crypto landing-page practice series:
 
 - Educational layout mockup; not affiliated with the brand; names/logos belong to their owners.
 - Made with the Yandex Practicum web development stack (HTML, CSS, JS, Git, Flexbox, Grid, BEM).
-- The popup QR code is loaded from an external service (`qrcoder.ru`) over plain HTTP, so it may not appear on the HTTPS demo page.
+- All addresses and QR codes are placeholders (`img/demo-qr.svg`); no external QR service is used. Copy-to-clipboard relies on clipboard.js from a CDN.

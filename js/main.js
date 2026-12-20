@@ -1,4 +1,7 @@
-// Конвертатор
+// Demo converter. Rates and addresses are placeholders; nothing is sent anywhere.
+const DEMO_ADDRESS = "demo-address<br>not-a-real-wallet"
+const DEMO_QR = '<img class="qr-code" src="img/demo-qr.svg" width="150" height="150" alt="Demo QR code placeholder">'
+
 let coin_1 = document.querySelector("#coin-1")
 let coin_2 = document.querySelector("#coin-2")
 let coin_3 = document.querySelector("#coin-3")
@@ -61,16 +64,15 @@ var total = 0
 var arrLength = coins.length
 var itsClass = 0;
 
-console.log(modal_qrcode)
 
 function send_from1 () {
     itsId = coin_1.id;
     from_coin_type.value = "BTC"
     from_coin_type1.innerHTML = "BTC"
     from_coin_type11.innerHTML = "BTC"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?bc1qzxuvwnxhftf5jxwxqxrt0t4txnf4tacwny6tez&4&0" width="150" height="150" border="0" title="QR код">'
+    modal_qrcode.innerHTML = DEMO_QR
     coin_1.classList.add('active')
-    adress.innerHTML = "bc1qzxuvwnxhftf5jxw<br>xqxrt0t4txnf4tacwny6tez"
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -80,8 +82,8 @@ function send_from2 () {
     from_coin_type.value = "ETH"
     from_coin_type1.innerHTML = "ETH"
     from_coin_type11.innerHTML = "ETH"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?0xB78aaACFc229BF7E820fdaba3D665888910376DC&4&0" width="150" height="150" border="0" title="QR код">'
-    adress.innerHTML = "0xB78aaACFc229BF7E820f<br>daba3D665888910376DC"
+    modal_qrcode.innerHTML = DEMO_QR
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -91,8 +93,8 @@ function send_from3 () {
     from_coin_type.value = "LTC"
     from_coin_type1.innerHTML = "LTC"
     from_coin_type11.innerHTML = "LTC"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?LVMSEmYV87Zh2w6c1NP5mHoiHSTpiNaE9H&4&0" width="150" height="150" border="0" title="QR код">'
-    adress.innerHTML = "LVMSEmYV87Zh2w6c1N<br>P5mHoiHSTpiNaE9H"
+    modal_qrcode.innerHTML = DEMO_QR
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -102,8 +104,8 @@ function send_from4 () {
     from_coin_type.value = "SOL"
     from_coin_type1.innerHTML = "SOL"
     from_coin_type11.innerHTML = "SOL"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?5ABiHirXgo1kcD5XGMafsQF6NW8QdUEjgFjiEwrNN5Yv&4&0" width="150" height="150" border="0" title="QR код">'
-    adress.innerHTML = "5ABiHirXgo1kcD5XGMa<br>fsQF6NW8QdUEjgFjiEwrNN5Yv"
+    modal_qrcode.innerHTML = DEMO_QR
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -113,8 +115,8 @@ function send_from5 () {
     from_coin_type.value = "BNB"
     from_coin_type1.innerHTML = "BNB"
     from_coin_type11.innerHTML = "BNB"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?bnb12sjyf3h66ene2tj802mu0u23zj5h0ycftmwahn&4&0" width="150" height="150" border="0" title="QR код">'
-    adress.innerHTML = "bnb12sjyf3h66ene2tj8<br>02mu0u23zj5h0ycftmwahn"
+    modal_qrcode.innerHTML = DEMO_QR
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -124,8 +126,8 @@ function send_from6 () {
     from_coin_type.value = "APT"
     from_coin_type1.innerHTML = "APT"
     from_coin_type11.innerHTML = "APT"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?0x7f009cadda7b6e8d7060adabd7b928687c35d897d3ac69b75b40839e4293b4d&4&0" width="150" height="150" border="0" title="QR код">'
-    adress.innerHTML = "0x7f009cadda7b6e8d7060ada<br>bd7b928687c35d897d3ac69b<br>75b40839e4293b4d"
+    modal_qrcode.innerHTML = DEMO_QR
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -135,8 +137,8 @@ function send_from7 () {
     from_coin_type.value = "USDT"
     from_coin_type1.innerHTML = "USDT"
     from_coin_type11.innerHTML = "USDT"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?0xB78aaACFc229BF7E820fdaba3D665888910376DC&4&0" width="150" height="150" border="0" title="QR код">'
-    adress.innerHTML = "0xB78aaACFc229BF7E820<br>fdaba3D665888910376DC"
+    modal_qrcode.innerHTML = DEMO_QR
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -146,8 +148,8 @@ function send_from8 () {
     from_coin_type.value = "USDT"
     from_coin_type1.innerHTML = "USDT"
     from_coin_type11.innerHTML = "USDT"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?THLKeiphK9aPnvRNrJ8fRFRmb2B8c9sH5t&4&0" width="150" height="150" border="0" title="QR код">'
-    adress.innerHTML = "THLKeiphK9aPnvRNrJ8<br>fRFRmb2B8c9sH5t"
+    modal_qrcode.innerHTML = DEMO_QR
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -157,8 +159,8 @@ function send_from9 () {
     from_coin_type.value = "XRP"
     from_coin_type1.innerHTML = "XRP"
     from_coin_type11.innerHTML = "XRP"
-    modal_qrcode.innerHTML = '<img class="qr-code" src="http://qrcoder.ru/code/?rHhooS5LuYURHJpYb6ToE3KswvMWkLaCfe&4&0" width="150" height="150" border="0" title="QR код">'
-    adress.innerHTML = "rHhooS5LuYURHJpYb6<br>ToE3KswvMWkLaCfe"
+    modal_qrcode.innerHTML = DEMO_QR
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateLeft ()
     exchange()
     return
@@ -231,7 +233,7 @@ function send_to8 () {
     to_coin_type.value = "USDT"
     to_coin_type1.innerHTML = "USDT"
     to_coin_type11.innerHTML = "USDT"
-    adress.innerHTML = ""
+    adress.innerHTML = DEMO_ADDRESS
     priceLocateRight ()
     exchange()
     return
